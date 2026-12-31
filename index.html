@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport"
+  content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CJR Studio - 3D Animation</title>
+<meta name="description"
+  content="CJR Studio me 2D aur 3D animation banao. Frame by frame drawing, GLB 3D model import, awaaz record, sound effect, community aur video export, sab phone par.">
+<meta name="keywords"
+  content="CJR Studio, 3D animation, 2D animation, flipaclip, blender, GLB import, animation maker">
+<meta name="author" content="CJR">
+<meta name="theme-color" content="#111318">
+<link rel="canonical" href="./">
+<link rel="icon" type="image/png" href="logo.png">
+<link rel="apple-touch-icon" href="logo.png">
+<link rel="manifest" href="manifest.json">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CJR Studio">
+<meta property="og:title" content="CJR Studio - 3D Animation">
+<meta property="og:description"
+  content="2D aur 3D animation banao, GLB model lao, awaaz record karo, video banao.">
+<meta property="og:image" content="share.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CJR Studio - 3D Animation">
+<meta name="twitter:description"
+  content="2D aur 3D animation banao, GLB model lao, awaaz record karo, video banao.">
+<meta name="twitter:image" content="share.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "CJR Studio - 3D Animation",
+  "applicationCategory": "MultimediaApplication",
+  "operatingSystem": "Any",
+  "description": "2D aur 3D animation banane wala app",
+  "offers": { "@type": "Offer", "price": "0" }
+}
+</script>
+
+<link rel="stylesheet" href="style.css">
+
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+  }
+}
+</script>
+</head>
+<body>
+
+<div id="loginScreen"></div>
+<div id="appScreen" style="display:none">
+  <header id="topBar"></header>
+  <main id="page"></main>
+  <div id="drawer"></div>
+  <div id="sheet"></div>
+</div>
+<div id="toast"></div>
+<input type="file" id="filePick" style="display:none">
+
+<script src="parts/home.js"></script>
+<script src="parts/menu.js"></script>
+<script src="parts/editor.js"></script>
+<script src="parts/environment.js"></script>
+<script src="parts/export.js"></script>
+<script src="parts/settings.js"></script>
+<script src="parts/community.js"></script>
+<script src="studio/draw2d.js"></script>
+<script src="studio/timeline.js"></script>
+<script src="studio/audio.js"></script>
+<script type="module" src="studio/model3d.js"></script>
+<script src="app.js"></script>
+<script type="module" src="firebase.js"></script>
+</body>
+</html>
