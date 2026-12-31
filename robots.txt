@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cjr62061-tech.github.io/3D-Viewing-/sitemap.xml
