@@ -1,0 +1,23 @@
+{
+  "name": "CJR Studio - 3D Animation",
+  "short_name": "CJR Studio",
+  "description": "2D aur 3D animation banao, GLB model lao, awaaz record karo, video banao.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#111318",
+  "theme_color": "#111318",
+  "lang": "hi",
+  "categories": ["entertainment", "graphics", "video"],
+  "icons": [
+    { "src": "logo.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "logo.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "logo.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "screenshots": [
+    { "src": "share.png", "sizes": "1200x630", "type": "image/png",
+      "form_factor": "wide", "label": "CJR Studio - 3D Animation" }
+  ]
+}
